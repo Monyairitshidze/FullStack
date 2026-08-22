@@ -1,0 +1,21 @@
+
+div.outer-cover{
+
+    width: 600px;
+    display: flex;
+    justify-content: space-around;
+    background-color: rgb(129, 159, 208);
+}
+
+img.image{
+
+    width: 180px;
+   
+}
+
+body{
+
+    display: flex;
+    justify-content: center;
+    margin: 40px auto;
+}
